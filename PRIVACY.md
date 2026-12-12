@@ -1,0 +1,2 @@
+# Privacy Policy – tenrex-colab
+tenrex-colab is a personal tool used only by its owner, Peter Toth, to manage his own Google Colab runtimes through the Colab API. It requests only the Colab scope on the owner's own Google account. It does not collect, store, sell or share data from any other person. OAuth tokens are kept privately on the owner's own computer and are never shared with third parties. Contact: through the GitHub profile https://github.com/tpeterke.
